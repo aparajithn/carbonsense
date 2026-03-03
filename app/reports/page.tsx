@@ -176,7 +176,7 @@ export default function ReportsPage() {
 
           <View style={styles.section}>
             <Text style={styles.sectionTitle}>Detailed Breakdown</Text>
-            {entry.scope_1_natural_gas_therms > 0 && (
+            {(entry.scope_1_natural_gas_therms || 0) > 0 && (
               <View style={styles.row}>
                 <Text style={styles.label}>Natural Gas: {entry.scope_1_natural_gas_therms} therms</Text>
                 <Text style={styles.value}>
@@ -184,7 +184,7 @@ export default function ReportsPage() {
                 </Text>
               </View>
             )}
-            {entry.scope_1_fleet_fuel_gallons > 0 && (
+            {(entry.scope_1_fleet_fuel_gallons || 0) > 0 && (
               <View style={styles.row}>
                 <Text style={styles.label}>Fleet Fuel: {entry.scope_1_fleet_fuel_gallons} gallons</Text>
                 <Text style={styles.value}>
@@ -192,7 +192,7 @@ export default function ReportsPage() {
                 </Text>
               </View>
             )}
-            {entry.scope_2_electricity_kwh > 0 && (
+            {(entry.scope_2_electricity_kwh || 0) > 0 && (
               <View style={styles.row}>
                 <Text style={styles.label}>Electricity: {entry.scope_2_electricity_kwh} kWh</Text>
                 <Text style={styles.value}>
@@ -200,7 +200,7 @@ export default function ReportsPage() {
                 </Text>
               </View>
             )}
-            {entry.scope_3_air_travel_miles > 0 && (
+            {(entry.scope_3_air_travel_miles || 0) > 0 && (
               <View style={styles.row}>
                 <Text style={styles.label}>Air Travel: {entry.scope_3_air_travel_miles} miles</Text>
                 <Text style={styles.value}>
@@ -208,7 +208,7 @@ export default function ReportsPage() {
                 </Text>
               </View>
             )}
-            {entry.scope_3_ground_travel_miles > 0 && (
+            {(entry.scope_3_ground_travel_miles || 0) > 0 && (
               <View style={styles.row}>
                 <Text style={styles.label}>Ground Travel: {entry.scope_3_ground_travel_miles} miles</Text>
                 <Text style={styles.value}>
@@ -216,7 +216,7 @@ export default function ReportsPage() {
                 </Text>
               </View>
             )}
-            {entry.scope_3_waste_tons > 0 && (
+            {(entry.scope_3_waste_tons || 0) > 0 && (
               <View style={styles.row}>
                 <Text style={styles.label}>Waste to Landfill: {entry.scope_3_waste_tons} tons</Text>
                 <Text style={styles.value}>
